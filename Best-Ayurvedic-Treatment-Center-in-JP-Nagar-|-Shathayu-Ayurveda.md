@@ -1,0 +1,1 @@
+[Ayurvedic Clinic in JP Nagar](https://shathayu.com/jp-nagar/), Bangalore - Book an appointment with the best ayurveda doctors in JP Nagar specialized in ayurvedic treatment for piles, asthma, diabetes, skin treatment, weight loss treatment, panchakarma, full body massage, Infertility, Migraine, PCOS/PCOD, Ayurveda Treatment, Ayurveda Medicines.
