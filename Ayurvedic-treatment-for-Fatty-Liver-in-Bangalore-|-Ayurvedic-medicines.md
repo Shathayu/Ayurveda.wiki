@@ -1,0 +1,1 @@
+Explore the natural [Ayurvedic treatments for fatty liver](https://shathayu.com/treatments/fatty-liver/), a condition that affects liver function and can lead to serious health complications.  Some commonly used Ayurvedic medicines for fatty liver include Liv-52, Arogyavardhini Vati, and Triphala Churna, among others.
