@@ -1,0 +1,1 @@
+Explore the world of Ayurveda to discover safe and natural remedies for Polycystic Ovary Syndrome (PCOS), a common hormonal disorder affecting women. [Ayurvedic Treatments for PCOS ](https://shathayu.com/treatments/pcos/)helps to manage symptoms, improve hormonal balance, and promote overall wellbeing.
