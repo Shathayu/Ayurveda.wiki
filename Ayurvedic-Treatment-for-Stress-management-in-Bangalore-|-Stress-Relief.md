@@ -1,0 +1,1 @@
+Discover how [Ayurvedic treatment for stress management](https://shathayu.com/wellness/stress-management/) can help you find inner peace and relaxation in the midst of a busy and stressful life. Ayurveda takes a holistic approach to managing stress and anxiety. Shathayu Ayurveda's stress management remedies involve herbal supplements, personalized therapies, and much more.
