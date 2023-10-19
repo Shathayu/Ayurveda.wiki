@@ -1,0 +1,1 @@
+Embark on a journey towards wellness with [Ayurvedic treatment](https://shathayu.com/treatments/), a holistic approach to health that addresses the root cause of imbalances in the body and mind. Learn about the principles of Ayurveda, the various treatment options available, and how this ancient practice can help you achieve lasting vitality and well-being.
