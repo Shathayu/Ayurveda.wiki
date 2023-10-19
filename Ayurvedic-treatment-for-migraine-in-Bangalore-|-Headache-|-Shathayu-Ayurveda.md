@@ -1,0 +1,1 @@
+Discover the traditional [Ayurvedic treatments for migraines](https://shathayu.com/treatments/migraine/) that aim to restore balance to the body and mind, promote relaxation, reduce stress, stress reduction techniques, alleviate pain, and more all without harmful side effects and manage symptoms and prevent future episodes.
