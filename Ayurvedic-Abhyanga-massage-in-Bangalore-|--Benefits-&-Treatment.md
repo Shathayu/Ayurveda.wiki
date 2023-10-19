@@ -1,0 +1,1 @@
+[Ayurvedic Abhyanga](https://shathayu.com/wellness/abhyanga/) Treatment: Abhyanga is the procedure where the whole body is massaged using specific medicated oil to nourish, revitalize the body. Abhyanga is a traditional Ayurvedic massage technique that helps body to promote relaxation, reduce stress, and improve overall wellbeing.
