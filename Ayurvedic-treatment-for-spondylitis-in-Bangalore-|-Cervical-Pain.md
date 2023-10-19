@@ -1,0 +1,1 @@
+Learn about [Ayurvedic treatments for spondylitis](https://shathayu.com/treatments/spondylitis/), a condition that affects the spine and causes pain and stiffness. Explore natural treatments, including herbal supplements, dietary changes, and lifestyle modifications, that can help manage symptoms and improve quality of life.
