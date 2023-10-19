@@ -1,0 +1,1 @@
+We have 3 kinds of [Membership card](https://shathayu.com/membership/), Me, We & Family Membership, Me contains 12 Abhyanga & Swedana, We contains 25 Abhyanga & Swedana or 18 Abhyanga & 1 Detox, Family contains 50 Abhyanga & Swedana or 36 Abhyanga & Swedana & 2 Detox. For more information Contact us on +91-9590484848.
