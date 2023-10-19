@@ -1,0 +1,1 @@
+The renowned Rasayana Chikitsa, or Rejuvenation Therapy, is often considered synonymous with rebirth, for it completely revitalizes the body. [Ayurvedic Rejuvenation Therapy](https://shathayu.com/wellness/rejuvenation/), helps in improvizing in toning up the skin and strengthening body tissues, so- as- to, facilitate longevity.
