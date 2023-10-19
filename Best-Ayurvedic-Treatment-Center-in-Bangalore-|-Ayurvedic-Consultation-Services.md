@@ -1,0 +1,1 @@
+Our centers offer[ expert consultation services](https://shathayu.com/doctor-consultation/) by experienced ayurvedic doctors. Treatments are available for various ailments like osteoarthritis, infertility, PCOS, Pain management, weight loss treatment, skin condition, etc. Our Clinics are open everyday from 6:00 am to 9:00 pm.
