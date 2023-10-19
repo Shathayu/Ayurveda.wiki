@@ -1,0 +1,1 @@
+[Shathayu Ayurveda](https://shathayu.com/contact-us/) is a Leading Ayurvedic Massages, Therapies and Treatment Provider in Bangalore. Post Pregnancy Massage, Elderly Care Treatment, Weight Loss massage, pain management, stress & anxiety treatment, etc. We are also specialized in traditional treatments with 100+ years Experience. Consult us Now.
