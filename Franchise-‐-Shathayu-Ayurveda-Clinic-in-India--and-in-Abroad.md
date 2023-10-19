@@ -1,0 +1,1 @@
+Shathayu Ayurveda brings you the[ best franchise opportunity](https://shathayu.com/franchise/), with low-cost Franchise investment. Our proposal helps you grow as the Ayurvedic clinic with ayurvedic products. Shathayu Ayurveda Franchise Scheme is an exclusive service program providing support to various entrepreneurs to start an Ayurvedic Treatment Center.
