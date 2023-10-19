@@ -1,0 +1,1 @@
+Shathayu Ayurveda is the top [ayurvedic & herbal product](https://shathayu.com/products/) company in India. Ayurvedic store for all types of herbal products with a portfolio of over  more than 100 years. Shathayu Ayurveda is a trusted ayurvedic brand for buying ayurvedic medicines online in India. Shop from a wide range of natural ayurvedic products.
